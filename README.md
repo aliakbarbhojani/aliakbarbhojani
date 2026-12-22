@@ -42,8 +42,7 @@
 ## Momentum
 
 <p align="center">
-  <img src="https://github-readme-stats-mcix922zd-ali-0b49.vercel.app/api?username=aliakbarbhojani&show_icons=true&hide_border=true&bg_color=0d0221&title_color=a855f7&icon_color=a855f7&text_color=e9d5ff&ring_color=7c3aed" width="100%"/>
-</p>
+  <img src="https://github-readme-stats-git-master-ali-0b49.vercel.app/api?username=aliakbarbhojani&show_icons=true&hide_border=true&bg_color=0d0221&title_color=a855f7&icon_color=a855f7&text_color=e9d5ff&ring_color=7c3aed" width="100%"/></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/aliakbarbhojani/aliakbarbhojani/output/github-contribution-grid-snake-dark.svg" width="100%"/>
